@@ -1,1 +1,49 @@
-**/node_modules
+# === Node / React ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log*
+
+# Build output
+build/
+dist/
+.cache/
+.next/
+out/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# === Java / Spring Boot ===
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# IDE settings
+*.ipr
+*.iws
+/.project
+/.classpath
+/.settings/
+
+# OS specific
+.DS_Store
+Thumbs.db
